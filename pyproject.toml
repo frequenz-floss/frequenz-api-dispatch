@@ -72,20 +72,20 @@ dev-flake8 = [
 dev-formatting = ["black == 26.10.1", "isort == 9.0.2"]
 dev-mkdocs = [
   "black == 26.10.1",
-  "Markdown==3.11.2",
+  "Markdown==3.11.5",
   "mike == 2.2.0",
   "mkdocs-gen-files == 0.6.1",
   "mkdocs-literate-nav == 0.6.3",
   "mkdocs-macros-plugin == 1.5.0",
-  "mkdocs-material == 9.8.0",
+  "mkdocs-material == 9.8.3",
   "mkdocstrings[python] == 1.0.8",
-  "mkdocstrings-python == 2.0.10",
+  "mkdocstrings-python == 2.0.12",
   "frequenz-repo-config[api] == 0.19.0",
 ]
 dev-mypy = [
   "mypy == 2.4.1",
   "grpc-stubs == 1.53.0.6",
-  "types-Markdown == 3.11.2.20261029",
+  "types-Markdown == 3.11.5.20261229",
   # For checking the noxfile, docs/ script, and tests
   "frequenz-api-dispatch[dev-mkdocs,dev-noxfile,dev-pytest]",
 ]
