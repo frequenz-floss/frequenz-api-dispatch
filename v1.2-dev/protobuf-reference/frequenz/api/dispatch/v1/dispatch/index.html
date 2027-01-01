@@ -2602,27 +2602,27 @@ each occurrence is defined by <code>DispatchData</code> in combination with <cod
       the dispatch may end, or it may be allowed to continue if conditions warrant it.
     - Indefinite durations apply to each occurrence individually—every instance of a recurring
       dispatch can also be indefinite.</p>
-<div class="language-text highlight"><pre><span></span><code>For instance, a dispatch might aim to keep a battery’s SoC stable. If conditions never
-change, it could theoretically run forever. Conversely, another indefinite dispatch might
-end as soon as a particular SoC goal is reached.
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>For instance, a dispatch might aim to keep a battery’s SoC stable. If conditions never
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>change, it could theoretically run forever. Conversely, another indefinite dispatch might
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>end as soon as a particular SoC goal is reached.
+</span></code></pre></div>
 <p>!!! note &#34;Recurring Indefinite Dispatches&#34;
     How recurring indefinite dispatches are managed is implementation-dependent.
     A key consideration is how to handle overlapping occurrences. For example, if a new
     dispatch is scheduled to start while a previous one is still running, the system
     needs a strategy to manage this.</p>
-<div class="language-text highlight"><pre><span></span><code>Commonly used approaches include:
-1.  **Start a new instance:** Each dispatch occurrence creates a new, independent
-    instance that runs in parallel with any existing ones. This can lead to
-    multiple dispatches &amp;#34;stacking up&amp;#34; if not managed carefully.
-2.  **Overwrite existing instances:** A new dispatch can replace an existing one
-    based on certain criteria, such as having the same `type` or `target`
-    components. This prevents multiple dispatches from running for the same
-    purpose simultaneously.
-
-The chosen strategy is critical for preventing resource contention and ensuring
-predictable behavior, especially with indefinite, recurring dispatches.
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>Commonly used approaches include:
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>1.  **Start a new instance:** Each dispatch occurrence creates a new, independent
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>    instance that runs in parallel with any existing ones. This can lead to
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>    multiple dispatches &amp;#34;stacking up&amp;#34; if not managed carefully.
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>2.  **Overwrite existing instances:** A new dispatch can replace an existing one
+</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a>    based on certain criteria, such as having the same `type` or `target`
+</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a>    components. This prevents multiple dispatches from running for the same
+</span><span id="__span-5-8"><a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a>    purpose simultaneously.
+</span><span id="__span-5-9"><a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a>
+</span><span id="__span-5-10"><a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a>The chosen strategy is critical for preventing resource contention and ensuring
+</span><span id="__span-5-11"><a id="__codelineno-5-11" name="__codelineno-5-11" href="#__codelineno-5-11"></a>predictable behavior, especially with indefinite, recurring dispatches.
+</span></code></pre></div>
 <p>!!! note &#34;Timestamps&#34;
     Timestamps are in UTC. It is the responsibility of the receiver to translate UTC
     to respective local timezone.</p>
